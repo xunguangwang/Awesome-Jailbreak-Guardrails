@@ -112,6 +112,7 @@ This repository is a list of research papers, articles, and resources related to
 * [SingProbe Technical Report](https://arxiv.org/abs/2608.30703), arXiv 2026
 * [HE-Guardrail: A Homomorphic Guardrail Against Jailbreak Attacks for Encrypted Large Language Model Inference](https://arxiv.org/abs/2609.21484), arXiv 2026
 * [GuardrailAgent: An Agentic Framework for Jailbreak Defense](https://yangzhangalmo.github.io/papers/EMNLP26-GuardrailAgent.pdf), EMNLP Findings 2026
+* [Jev as an LLM Safety Guardrail: An Empirical Study of Input Filtering, Selective Output Review, and Over-Refusal](https://arxiv.org/abs/2611.08845), arXiv 2026
 * [Evaluating Jev for LLM Moderation and Cascaded Guardrails](https://arxiv.org/abs/2612.07408), arXiv 2026
 
 ## MLLMs' Jailbreak Guardrails
