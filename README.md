@@ -115,6 +115,7 @@ This repository is a list of research papers, articles, and resources related to
 * [GuardrailAgent: An Agentic Framework for Jailbreak Defense](https://yangzhangalmo.github.io/papers/EMNLP26-GuardrailAgent.pdf), EMNLP Findings 2026
 * [Jev as an LLM Safety Guardrail: An Empirical Study of Input Filtering, Selective Output Review, and Over-Refusal](https://arxiv.org/abs/2611.08845), arXiv 2026
 * [Evaluating Jev for LLM Moderation and Cascaded Guardrails](https://arxiv.org/abs/2612.07408), arXiv 2026
+* [PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection](https://arxiv.org/abs/2612.23078), arXiv 2026
 
 ## MLLMs' Jailbreak Guardrails
 * [VLMGuard: Bootstrapping Malicious Prompt Detectors from Unlabeled Vision-Language Prompts in the Wild](https://arxiv.org/abs/2410.00296), TMLR 2026
